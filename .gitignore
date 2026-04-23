@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform lock file (optional)
+.terraform.lock.hcl
+
+# OS files
+.DS_Store
+.vscode/
+.idea/
